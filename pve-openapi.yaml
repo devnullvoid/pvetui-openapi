@@ -1,5 +1,5 @@
 info:
-    description: Generated from https://pve.proxmox.com/pve-docs/api-viewer/apidoc.js on 2026-12-13T02:35:10Z. Paths/params are best-effort; regenerate after upgrades.
+    description: Generated from https://pve.proxmox.com/pve-docs/api-viewer/apidoc.js on 2026-12-20T03:40:13Z. Paths/params are best-effort; regenerate after upgrades.
     title: Proxmox VE API (generated from apidoc.js)
     version: generated
 openapi: 3.0.3
@@ -9513,8 +9513,8 @@ paths:
                                         - group
                                     type: string
                             required:
-                                - action
                                 - type
+                                - action
                             type: object
             responses:
                 "200":
@@ -18569,8 +18569,8 @@ paths:
                                 url:
                                     type: string
                             required:
-                                - key
                                 - url
+                                - key
                             type: object
             responses:
                 "200":
@@ -31585,8 +31585,8 @@ paths:
                                         - group
                                     type: string
                             required:
-                                - type
                                 - action
+                                - type
                             type: object
             responses:
                 "200":
